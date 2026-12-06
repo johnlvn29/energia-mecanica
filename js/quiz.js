@@ -1,0 +1,1 @@
+function resp(v){document.getElementById('resultado').innerHTML=v==='certo'?'✅ Correto! A velocidade influencia ao quadrado.':'❌ Revise a fórmula da energia cinética.';}
